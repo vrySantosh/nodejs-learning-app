@@ -1,0 +1,19 @@
+{
+  "name": "nodejs-learning-app",
+  "version": "1.0.0",
+  "description": "A Node.js application designed for learning the language step-by-step.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/basics/hello-world.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "learning",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {}
+}
